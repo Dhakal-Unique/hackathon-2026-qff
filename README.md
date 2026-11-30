@@ -40,7 +40,7 @@ For inspiration, explore a project developed during Qiskit Fall Fest PNC 2025:
 
 Before starting your project, carefully read our submission requirements, expected deliverables, technical requirements, and evaluation criteria.
 
-**[Read the Submission Guidelines](SUBMISSION_GUIDELINES.md)**
+**[Read the Submission Guidelines](Submition_guide.md)**
 
 ### Useful Resources
 
