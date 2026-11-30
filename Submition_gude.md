@@ -126,12 +126,11 @@ Projects may be evaluated based on the following aspects:
 Participants are encouraged to explore the following resources while developing their projects:
 
 - [Qiskit Documentation](https://docs.quantum.ibm.com/)
-- [Qiskit GitHub Repository](https://github.com/Qiskit/qiskit)
 - [IBM Quantum Learning](https://learning.quantum.ibm.com/)
 - [Qiskit Textbook](https://qiskit.org/learn)
-- [Qiskit Aer](https://github.com/Qiskit/qiskit-aer)
 - [Qiskit Nature](https://github.com/qiskit-community/qiskit-nature)
-- [Qiskit Optimization](https://github.com/qiskit-community/qiskit-optimization)
+- [Error mitigation And Suppression Techniques](https://quantum.cloud.ibm.com/docs/en/guides/error-mitigation-and-suppression-techniques)
+
 
 ## 8. Final Note
 
