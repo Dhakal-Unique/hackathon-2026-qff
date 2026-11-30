@@ -147,5 +147,4 @@ The goal is not simply to build a quantum circuit, but to understand the problem
 ---
 
 **Qiskit Fall Fest PNC 2026**  
-Organized by: SciTech Society, Prithvi Narayan Campus  
-Pokhara, Nepal
+
